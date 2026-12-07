@@ -1,5 +1,6 @@
-<h1 align="center">Pedro Alves</h1>
-<p align="center"><strong>Software Developer</strong><br>React &nbsp; / &nbsp; Next.js &nbsp; / &nbsp; TypeScript</p>
+<p align="center">
+  <img src="./pedro-alves-banner.png" alt="Pedro Alves · Software developer · React / Next.js / TypeScript" width="100%">
+</p>
 <p align="center"><a href="https://www.linkedin.com/in/pdroalves77/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/pdroAlves77?tab=repositories">Browse my code</a></p>
 
 ## From the form to the API
