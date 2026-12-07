@@ -1,62 +1,25 @@
-# Pedro Alves
+<h1 align="center">Pedro Alves</h1>
+<p align="center"><strong>Software Developer</strong><br>React &nbsp; / &nbsp; Next.js &nbsp; / &nbsp; TypeScript</p>
+<p align="center"><a href="https://www.linkedin.com/in/pdroalves77/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/pdroAlves77?tab=repositories">Browse my code</a></p>
 
-**Software Developer | TypeScript, React & Node.js**
+## From the form to the API
 
-I'm a software developer based in Brazil, with professional experience building frontend features for corporate applications.
+I'm Pedro, a software developer based in Brazil. At work, I build React and Next.js interfaces for business workflows: forms that validate input, data tables that surface the right information, and API integrations that make it clear what happened when someone clicks **Save**.
 
-My work includes forms, data tables, API integration, validation, and loading and error states. I'm expanding my backend skills, with a focus on APIs, databases, automated testing, and software design.
+## Selected work
 
-[LinkedIn](https://www.linkedin.com/in/pdroalves77/) · [GitHub repositories](https://github.com/pdroAlves77?tab=repositories)
+### 01 / [Mundo Pet](https://github.com/pdroAlves77/agendamento-pet)
 
-## Selected Projects
+**An appointment scheduler for a pet shop.** Pick a day, book a service, and see what's already on the schedule. The prototype checks for conflicting appointments in the same browser and keeps bookings after a refresh using local storage.
 
-### Virtual Store — Frontend & REST API
+`JavaScript` · `HTML` · `CSS`
 
-An ongoing project exploring product management across a React interface and a Node.js backend.
+### 02 / [SaaS & RBAC](https://github.com/pdroAlves77/next-saas-rbac) · Work in progress
 
-- **Frontend:** React, TypeScript, Vite, and Material UI, with product listing and creation screens.
-- **Backend:** JavaScript, Node.js, Express, MongoDB, and Mongoose, with product CRUD routes and schema validation.
-- **Focus:** Connecting user interfaces, HTTP endpoints, and data models.
+**An experiment in who can do what inside an organization.** This TypeScript project uses CASL to model what an owner, an administrator, and a member can do. It includes permission definitions and an initial API route; sign-in and organization workflows are still in progress.
 
-[Frontend repository](https://github.com/pdroAlves77/virtual_store_ui) · [API repository](https://github.com/pdroAlves77/virtual_store_api)
+`TypeScript` · `CASL` · `Fastify` · `Zod`
 
-### Mundo Pet — Appointment Scheduler
+## Backend
 
-A browser-based application for managing pet shop appointments.
-
-- Create, view, and remove appointments, organized by date and time period.
-- Validate required fields, phone numbers, and scheduling conflicts.
-- Store appointments locally using `localStorage`.
-
-**Stack:** JavaScript, HTML, and CSS.
-
-[Repository](https://github.com/pdroAlves77/agendamento-pet) · [Demo](https://pdroalves77.github.io/agendamento-pet/)
-
-### SaaS & RBAC — Work in Progress
-
-A learning project exploring role-based access control and organization permissions.
-
-The repository currently includes a TypeScript monorepo, permission definitions using CASL, and an initial Fastify route with Zod validation. Authentication and organization workflows remain under development.
-
-[Repository](https://github.com/pdroAlves77/next-saas-rbac)
-
-## Technical Background
-
-| Area | Technologies |
-| --- | --- |
-| Frontend | TypeScript, JavaScript, React, Next.js, HTML, CSS |
-| Backend | Node.js, Express, REST APIs |
-| Data | MongoDB, Mongoose, SQL |
-| Development tools | Git, GitHub |
-| Additional experience | Python, AWS S3, AWS Glue, Amazon Redshift |
-
-## Current Learning Focus
-
-- Backend development and relational database modeling.
-- Automated testing and error handling.
-- Networking, software architecture, and system design fundamentals.
-
-## Languages
-
-- **Portuguese:** Native.
-- **English:** Advanced — self-assessed C1.
+I use Node.js, Express, and REST APIs in personal projects. I'm currently going deeper into SQL data modeling, integration tests, and Docker.
