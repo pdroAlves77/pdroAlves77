@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./imagem_2026-12-09_162512037.png" alt="Pedro Alves — I build things that make someone’s day a little easier. Illustration of LeBron reaching for a cursor." width="100%">
 </p>
-<p align="center"><a href="https://www.linkedin.com/in/pdroalves77/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/pdroAlves77?tab=repositories">Browse my code</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/pdroalves77/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg" width="30" height="30" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/pdroAlves77?tab=repositories"><img src="https://cdn.simpleicons.org/github/6E8398" width="30" height="30" alt="GitHub repositories"></a></p>
 
 ## From the form to the API
 
