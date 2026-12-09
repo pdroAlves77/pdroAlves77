@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./pedro-alves-banner.png" alt="Pedro Alves · Software developer · React / Next.js / TypeScript" width="100%">
+  <img src="./imagem_2026-12-09_162512037.png" alt="Pedro Alves — I build things that make someone’s day a little easier. Illustration of LeBron reaching for a cursor." width="100%">
 </p>
 <p align="center"><a href="https://www.linkedin.com/in/pdroalves77/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/pdroAlves77?tab=repositories">Browse my code</a></p>
 
