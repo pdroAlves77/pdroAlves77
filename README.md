@@ -17,7 +17,9 @@ I'm Pedro, a software developer based in Brazil. At work, I build React and Next
 
 ### 02 / [Billing System](https://github.com/pdroAlves77/billing-system) · In development
 
-**A billing dashboard for one-off charges in Brazilian reais.** Enter an amount and a due date, then check the payment status. The [live demo](https://billing-system-demo-xi.vercel.app/) saves simulated charges in your browser. It doesn't connect to the API or move real money.
+**What happens if a Pix payment confirmation arrives twice?** The local API stores one-off charges in PostgreSQL and simulates payment confirmation. Next, I’ll test how the API handles duplicate webhook events in the Asaas sandbox.
+
+[Try the demo](https://billing-system-demo-xi.vercel.app/) to create and track a simulated charge. It runs entirely in your browser without connecting to the API or moving real money.
 
 **Demo:** `React` · `TypeScript`  
 **Local backend:** `Java 21` · `Spring Boot` · `PostgreSQL` · `Docker`
