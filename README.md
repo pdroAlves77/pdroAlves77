@@ -17,9 +17,9 @@ I'm Pedro, a software developer based in Brazil. At work, I build React and Next
 
 ### 02 / [Billing System](https://github.com/pdroAlves77/billing-system) · In development
 
-**What happens if a Pix payment confirmation arrives twice?** The local API stores one-off charges in PostgreSQL and simulates payment confirmation. Next, I’ll test how the API handles duplicate webhook events in the Asaas sandbox.
+A billing dashboard for tracking one-off charges in Brazilian reais. The Java API handles a common failure: if a charge is saved but the response never arrives, retrying with the same idempotency key returns the original charge instead of creating another one.
 
-[Try the demo](https://billing-system-demo-xi.vercel.app/) to create and track a simulated charge. It runs entirely in your browser without connecting to the API or moving real money.
+[Try the demo](https://billing-system-demo-xi.vercel.app/) to filter charges by status or simulate a dropped connection and retry. It runs in your browser without calling the API or processing real payments.
 
 **Demo:** `React` · `TypeScript`  
 **Local backend:** `Java 21` · `Spring Boot` · `PostgreSQL` · `Docker`
