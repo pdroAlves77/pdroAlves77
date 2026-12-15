@@ -24,4 +24,4 @@ I'm Pedro, a software developer based in Brazil. At work, I build React and Next
 
 ## Backend
 
-I use Node.js, Express, and REST APIs in personal projects. I'm currently going deeper into SQL data modeling, integration tests, and Docker.
+I use Node.js, Express, and REST APIs in personal projects. I'm currently going deeper into SQL data modeling, integration tests, Java, Spring Boot, Python and Docker.
